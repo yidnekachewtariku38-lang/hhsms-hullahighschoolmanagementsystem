@@ -1,0 +1,6 @@
+{
+  "name": "HHSMS — Hulla High School Management System",
+  "description": "Dynamic, multi-user, real-time government school management platform for Hulla High School (Sidama, Ethiopia) with 11 interconnected modules, Amharic/English localization, Ethiopian calendar, and offline-first attendance and marks entry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
